@@ -3,6 +3,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <locale.h>
+#include <windows.h>
 
 struct tovar
 {
@@ -17,8 +18,9 @@ struct tovar
 typedef struct tovar TOVAR;
 int main()
 {
+    SetConsoleCP(1251);
+    SetConsoleOutputCP(1251);
     setlocale(LC_ALL, "Russian");
-    setlocale(LC_CTYPE, "rus");
 
     TOVAR product;
     printf("--- Ввод данных о товаре ---\n");
